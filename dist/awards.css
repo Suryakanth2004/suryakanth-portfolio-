@@ -1,0 +1,142 @@
+/* The trophy display sits between the dark career section and the paper plane. */
+@media(min-width:961px) and (max-width:1130px){nav{left:45%;gap:2.25vw}}
+@media(min-width:761px) and (max-width:960px){nav{left:42%;gap:1.67vw;font-size:.915rem}}
+#awards{--ice:#e2e9ff;--stroke:#3252b840;--scene:clamp(298px,min(29vw,40svh),490px);--object:calc(var(--scene)*.89);position:relative;overflow:clip;isolation:isolate;padding:clamp(58px,7svh,116px) 0 clamp(44px,6svh,86px);background:radial-gradient(ellipse 50% 56% at 50% 43%,var(--bg) 8%,transparent 92%),linear-gradient(180deg,#eff2fc,var(--ice) 48%,#f2f4fb)}
+.dark #awards{--ice:#192440;--stroke:#7190fd66;background:radial-gradient(ellipse 45% 54% at 50% 40%,#293863,transparent 96%),linear-gradient(#15171e,var(--ice) 49%,#15171e)}
+#awards:before{content:"";position:absolute;inset:0;background:url(grain.svg);opacity:.23;mix-blend-mode:soft-light;z-index:-1}
+.shelf-top,.shelf-controls,.shelf-dots,.prize-nav{display:flex;align-items:center;justify-content:space-between}
+.shelf-top{position:relative;z-index:2}
+.shelf-top .btn{min-height:46px}
+.shelf{position:relative;height:var(--scene);width:min(100%,1950px);margin:clamp(5px,1.5svh,22px) auto clamp(22px,3.1svh,50px);touch-action:pan-y pinch-zoom;user-select:none;cursor:grab;-webkit-user-select:none;isolation:isolate}
+.trophy-orbit{pointer-events:none;position:absolute;width:113%;height:52%;top:34%;left:-6.5%;border:1px solid var(--stroke);border-radius:50%}
+.trophy-orbit:before,.trophy-orbit:after,.trophy-orbit i{position:absolute;content:'';width:8px;aspect-ratio:1;background:var(--blue);border-radius:50%;translate:-50% -50%}
+.trophy-orbit:before{left:19%;top:89.25%}
+.trophy-orbit:after{left:81%;top:89.25%}
+.trophy-orbit i{top:6.7%;left:25%;background:var(--ink);width:6px}
+.trophy-orbit i:last-child{left:75%}
+.etching{position:absolute;height:100%;aspect-ratio:450/384;top:0;left:50%;translate:-50% 0;pointer-events:none;z-index:20}
+.etching svg{width:100%;height:100%;overflow:visible}
+.etching .ticks{stroke:var(--blue);stroke-width:6;stroke-linecap:round}
+.etching .shine{stroke:none;fill:var(--ink);transform-box:fill-box;transform-origin:center;animation:twinkle 6.5s infinite ease-in-out}
+.etching .shine:last-child{fill:var(--blue);animation-delay:-2s}
+.trophy-row,.burst{position:absolute;inset:0}
+.burst i{position:absolute;left:50%;top:53%;width:7px;height:12px;border-radius:1px;opacity:0}
+.trophy{display:block;position:absolute;height:var(--object);width:var(--object);top:48%;left:50%;transform-origin:50% 50%;cursor:pointer;user-select:none;touch-action:pan-y pinch-zoom;outline-offset:0;border-radius:16px}
+.trophy img{pointer-events:none;user-select:none;transition:translate .42s var(--ease);position:absolute;inset:0;aspect-ratio:1}
+.trophy:before{content:'';width:74%;height:11%;position:absolute;left:13%;bottom:-2%;background:radial-gradient(ellipse closest-side,#16206450,transparent);transform:scaleX(.95);transition:transform .35s var(--ease)}
+.dark .trophy:before{background:radial-gradient(ellipse closest-side,#030517cc,transparent)}
+.trophy[aria-current=true] img{animation:float-prize 4s ease-in-out infinite}
+@keyframes float-prize{50%{transform:translateY(-2.8%)}}
+@media(hover:hover){
+ .trophy:hover img{translate:0 -4.5%}
+ .trophy:hover:before{transform:scaleX(.82)}
+}
+.shelf.is-dragging,.shelf.is-dragging .trophy{cursor:grabbing}
+.shelf.is-dragging img{translate:none}
+.shelf-controls{position:relative;max-width:1130px;align-items:flex-start}
+.shelf-description{text-align:center;width:78%}
+.award-label .mono,.prize-story .mono{color:#1e41cb;display:flex;align-items:center;justify-content:center;gap:.85em;letter-spacing:.055em}
+.dark .award-label .mono,.dark .prize-story .mono{color:#9fb4ff}
+.award-label .mono:before{content:"";order:1;width:4px;height:4px;flex-shrink:0;border-radius:50%;background:currentColor}
+.award-label .mono span{order:2}
+.award-label h3{font:700 clamp(1.9rem,3.36vw,3.65rem)/1.06 Inter,sans-serif;letter-spacing:-.064em;margin:14px auto 24px;text-wrap:balance}
+#inspect{margin:auto;min-height:48px;gap:16px}
+#inspect span{font:400 1.55rem/1 DM;transition:rotate .4s var(--ease)}
+#inspect:hover span{rotate:90deg}
+.turn{margin-top:24px;border:1px solid color-mix(in srgb,var(--ink) 27%,transparent);border-radius:50px;padding:12px 24px;font-weight:700;letter-spacing:-.025em;transition:color .25s,background .25s,border-color .25s}
+.turn:hover,.turn:focus-visible{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.shelf-dots{justify-content:center;margin-top:12px}
+.shelf-dots button{width:26px;height:36px;display:grid;place-items:center}
+.shelf-dots button:before{content:'';width:7px;height:7px;border-radius:100px;background:color-mix(in srgb,var(--ink) 22%,transparent);transition:.45s var(--ease)}
+.shelf-dots button[aria-pressed=true]:before{width:22px;background:var(--blue)}
+.shelf-dots button:hover:before{background:var(--blue)}
+#honors{width:min(90vw,880px)}
+#honors h2{font-size:clamp(2.2rem,4vw,3.5rem);margin:18px 0 26px}
+#honor-rows button{border-top:1px solid var(--rule);display:grid;text-align:left;grid-template-columns:74px 1fr auto;align-items:center;gap:22px;padding:13px 0;width:100%;line-height:1.23}
+#honor-rows strong{font-size:clamp(1.06rem,1.68vw,1.33rem);letter-spacing:-.036em}
+#honor-rows button:hover strong{color:var(--blue)}
+#honor-rows small{font-size:.9375rem;display:block;color:var(--text);margin-top:4px}
+#honor-rows img{aspect-ratio:1;transition:transform .5s var(--ease)}
+#honor-rows button:hover img{transform:scale(1.15) rotate(-5deg)}
+#award-info{width:min(94vw,1010px)}
+#award-info .modal{padding:20px clamp(24px,3vw,44px) 14px}
+.prize-layout{display:grid;grid-template-columns:42% 1fr;gap:6%;align-items:center;margin:32px 0}
+.turntable-panel{display:grid;place-items:center;position:relative;border-radius:22px;padding:9% 5% 6%;background:radial-gradient(ellipse at 50% 30%,#fff,#d9e3fe);overflow:hidden}
+.dark .turntable-panel{background:radial-gradient(ellipse at 50% 30%,#394e7f,#131924)}
+.spin-pad{width:100%;aspect-ratio:1;position:relative;cursor:grab;user-select:none;touch-action:pan-y pinch-zoom;border-radius:14px}
+.spin-pad:active{cursor:grabbing}
+.spin-pad:before{content:'';width:65%;height:9%;position:absolute;bottom:-2%;left:17.5%;background:radial-gradient(ellipse closest-side,#16206446,transparent)}
+.spin-pad>*{position:absolute;pointer-events:none;inset:0}
+.spin-pad{overflow:clip}
+#reel{width:800%;height:400%;max-width:none;will-change:transform}
+.spin-note{font:400 1.45rem Note;rotate:-4deg;color:var(--blue);margin-top:1rem}
+.prize-story .mono{justify-content:flex-start;letter-spacing:.03em}
+.prize-story h2{font:700 clamp(2rem,3.3vw,3.4rem)/1.04 Inter,Arial;letter-spacing:-.068em;margin:16px 0 14px;outline:none;text-wrap:balance}
+.prize-story h3{font-size:1.25rem;letter-spacing:-.035em;line-height:1.2}
+.prize-story p{color:var(--text);font-size:1.0625rem;margin-top:12px;max-width:40ch;line-height:1.55}
+.prize-media{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;margin:22px 0 0}
+.prize-media button,.prize-media a{display:flex;align-items:center;gap:9px;font-weight:700;font-size:.96rem;letter-spacing:-.02em}
+.prize-media button:hover,.prize-media a:hover{color:var(--blue)}
+.prize-media img{width:52px;height:42px;object-fit:cover;border-radius:5px}
+.prize-media .source-link{border-bottom:1px solid currentColor}
+.prize-nav{padding-top:14px;border-top:1px solid var(--rule)}
+#souvenir{width:min(90vw,1050px)}
+#souvenir h3{max-width:86%;line-height:1.22;font-size:1.2rem;margin:18px 0}
+#souvenir img{object-fit:contain;max-height:68svh}
+@media(max-width:960px){
+ #awards{--scene:274px}
+ .shelf-controls{width:90%}
+ .turn{padding:11px 19px}
+}
+@media(max-width:760px){
+ #awards{--scene:clamp(232px,69vw,345px);padding:54px 0 42px}
+ .shelf-top{flex-wrap:wrap;gap:20px}
+ .shelf-top .btn{font-size:.885rem;min-height:41px;padding:0 15px;gap:8px}
+ .shelf-top h2{font-size:clamp(2.3rem,11.35vw,3.6rem)}
+ .shelf{margin:31px auto 24px}
+ .shelf-controls{display:block}
+ .shelf-description{width:100%}
+ .trophy-orbit{width:146%;left:-23%;top:30%;height:56%}
+ .trophy-orbit i{left:28%;top:4.9%}
+ .trophy-orbit i:last-child{left:72%}
+ .trophy-orbit:before{left:27%;top:94.5%}
+ .trophy-orbit:after{left:73%;top:94.5%}
+ .award-label h3{font-size:clamp(1.7rem,6vw,2.1rem);margin:12px auto 20px;max-width:22ch;min-height:2lh;display:grid;align-content:center}
+ .award-label .mono{letter-spacing:.01em;font-size:.75rem;gap:.6em}
+ .award-label .mono span{max-width:75%}
+ .turn{position:absolute;bottom:0;padding:0;border:0;margin:0;font-size:.95rem;height:45px;width:18%}
+ .turn.prev{left:0}.turn.next{right:0}
+ #inspect{min-height:45px}
+ .shelf-dots{margin-top:11px}
+ #honor-rows button{grid-template-columns:54px 1fr;gap:12px}
+ #honor-rows small{font-size:.89rem}
+ #honor-rows time{grid-column:2;grid-row:2;margin-top:-8px;font-size:.75rem;color:var(--text)}
+ #honor-rows img{grid-row:span 2}
+ #award-info .modal{padding:12px 18px}
+ .prize-layout{display:block;margin:10px 0 22px}
+ .turntable-panel{height:clamp(195px,34svh,310px);padding:0;display:flex;flex-direction:column;justify-content:center}
+ .spin-pad{width:auto;height:75%}
+ .spin-note{font-size:1.26rem;margin-top:6px}
+ .prize-story{margin-top:21px}
+ .prize-story h2{font-size:clamp(1.65rem,6.25vw,2.2rem);margin:9px 0 12px}
+ .prize-story h3{font-size:1.1rem}
+ .prize-story p{font-size:1rem;margin-top:8px}
+ .prize-nav .plain{font-size:.875rem;padding:6px 0}
+ .prize-media{gap:16px;margin-top:16px}
+ .prize-media img{width:38px;height:34px}
+ .prize-media button{font-size:.9rem}
+}
+@media(max-width:375px){
+ #honors-list{padding:0 11px;gap:6px}
+ .shelf-top{gap:8px}
+ .award-label .mono{min-height:2lh}
+ .award-label h3{font-size:clamp(1.35rem,7vw,1.65rem)}
+ .prize-nav .mono{font-size:.75rem}
+}
+
+@media(min-width:961px) and (max-height:820px){
+ #awards{--scene:clamp(242px,38svh,312px);padding:5svh 0 4svh}
+ .shelf-top h2{font-size:clamp(3.2rem,9svh,4.7rem)}
+ .shelf{margin-block:1svh 2svh}
+ .award-label h3{margin:10px auto 18px;font-size:clamp(1.9rem,4.95svh,2.6rem)}
+}

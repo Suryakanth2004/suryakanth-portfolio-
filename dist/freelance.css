@@ -1,0 +1,213 @@
+/* Match the personal portfolio's theme switch and local typefaces. */
+@media (min-width:761px){
+ #nav{position:static;transform:none;gap:clamp(16px,2.35vw,42px);white-space:nowrap}
+}
+@media (min-width:761px) and (max-width:960px){
+ #nav{gap:1.45vw;font-size:clamp(.875rem,1.7vw,.94rem)}
+ .controls{gap:8px}
+ .controls .btn.ink{padding-inline:17px}
+ .controls .btn svg{display:none}
+}
+#nav .hire-link{font-weight:700;color:var(--blue)}
+#nav .hire-link:hover{color:var(--ink)}
+.hire-link svg{display:inline-block;width:.94em;height:.94em;vertical-align:-.07em;transition:transform .22s}
+.hire-link:hover svg{transform:translate(2px,-2px)}
+
+#sk-studio {
+  --sk-paper:#f3f5fa; --sk-ink:var(--ink); --sk-soft:var(--text);
+  --sk-blue:var(--blue); --sk-rule:#d5dbea; --sk-cast:#12194e38;
+  container:sk-cta / inline-size;
+  isolation:isolate; display:block; width:100%; margin:0; padding:0;
+  background:var(--sk-paper); color:var(--sk-ink);
+  border-block:1px solid var(--sk-rule);
+}
+.dark #sk-studio {
+  --sk-paper:#10121c; --sk-soft:#c2c8dd; --sk-rule:#303754; --sk-cast:#0009;
+}
+#sk-studio *,#sk-studio *::before,#sk-studio *::after{box-sizing:border-box}
+#sk-studio .sk-jump {
+  display:grid; grid-template-columns:52% 46%; gap:2%; align-items:center;
+  width:min(87.2%,1480px); margin:0 auto; padding:clamp(32px,4cqi,68px) 0;
+  text-decoration:none; color:inherit; background:none; text-align:left;
+  touch-action:manipulation; -webkit-tap-highlight-color:transparent;
+}
+@media(max-width:760px) and (max-height:700px){
+ #nav.open{font-size:1.38rem;padding-block:6px 14px}
+ #nav.open a{padding-block:clamp(6px,1.35svh,11px)}
+}
+#sk-studio .sk-jump:focus-visible{outline:3px solid var(--sk-blue);outline-offset:5px}
+#sk-studio .sk-intro{min-width:0;position:relative;z-index:2}
+#sk-studio .sk-tag {
+  display:flex; align-items:center; gap:9px; text-transform:uppercase;
+  font:400 clamp(11px,1.02cqi,14px)/1.3 Mono,ui-monospace,monospace;
+  letter-spacing:.1em; color:var(--sk-soft);
+}
+#sk-studio .sk-tag svg{width:1.78em;height:1.78em;color:#fa6026;transition:transform .65s}
+#sk-studio h2 {
+  margin:clamp(14px,1.5cqi,25px) 0 0; padding:0; color:var(--sk-ink);
+  font:700 clamp(32px,5.38cqi,88px)/1.02 Inter,Arial,sans-serif;
+  letter-spacing:-.066em; text-transform:none;
+}
+#sk-studio h2 em {
+  color:var(--sk-blue); display:block;
+  font:italic 400 1.18em/1 Georgia,serif; letter-spacing:-.058em;
+}
+#sk-studio p {
+  margin:clamp(15px,1.8cqi,26px) 0 0;
+  max-width:28em; color:var(--sk-soft); letter-spacing:-.014em;
+  font:400 clamp(15px,1.4cqi,20px)/1.5 DM,Arial,sans-serif; text-wrap:pretty;
+}
+#sk-studio #sk-studio-button {
+  display:inline-flex; gap:18px; align-items:center; justify-content:center;
+  margin-top:clamp(20px,2.25cqi,34px); min-height:48px; padding:.88em 1.45em;
+  border-radius:100px; color:white; background:#234ffe;
+  font:700 clamp(15px,1.27cqi,18px)/1.3 DM,Arial,sans-serif;
+  letter-spacing:-.02em; transition:transform .25s, box-shadow .25s, background .25s;
+}
+#sk-studio #sk-studio-button svg{width:1.12em;height:1.12em;transition:transform .28s}
+#sk-studio .sk-stage {
+  width:100%; position:relative; container-type:inline-size; isolation:isolate;
+  aspect-ratio:1.21; user-select:none; pointer-events:none;
+}
+#sk-studio .sk-stage div,#sk-studio .sk-stage i,#sk-studio .sk-stage b{display:block;position:absolute;margin:0}
+#sk-studio .sk-disc {
+  left:12%;top:1%;width:79%;height:94%;border-radius:50%;
+  background:radial-gradient(circle,#ffffff36 .65px,transparent 1px) 0 0/1.35cqi 1.35cqi,
+  radial-gradient(circle at 67% 22%,#638bff 0%,#254ef1 38%,#113abe 68%,#04125d);
+  mask-image:linear-gradient(#000 0 72%,transparent 99%);
+}
+#sk-studio .sk-ring {
+  inset:25% 4% 27%;border-radius:100%;
+  border:1px solid #abb9e9;box-shadow:0 1px 1px #fff9;
+  transform:rotate(-21deg);transition:transform .8s cubic-bezier(.2,.8,.3,1);
+}
+#sk-studio .sk-ring::before {
+  content:"";position:absolute;left:10%;top:14%;width:5.4%;aspect-ratio:1;
+  border-radius:50%;background:radial-gradient(circle at 29% 25%,white,#ffab61 15%,#ff601e 44%,#b82805 80%);
+  box-shadow:0 .9cqi 2cqi #21167350;
+}
+#sk-studio .sk-star {
+  top:11%;left:73%;width:11%;aspect-ratio:1;
+  background:linear-gradient(115deg,#96a6ca 10%,#fff 45%,#d5dcf0 56%,#8996b8 74%);
+  clip-path:polygon(50% 0,57% 34%,66% 43%,100% 50%,66% 57%,57% 65%,50% 100%,43% 66%,34% 57%,0 50%,34% 43%,43% 34%);
+  transition:transform .7s;
+}
+#sk-studio .sk-small{width:6%;left:11%;top:55%}
+#sk-studio .sk-floor {
+  width:98%;height:27%;left:1%;bottom:1%;
+  background:radial-gradient(ellipse closest-side,var(--sk-cast),transparent);
+  transform:rotate(-3deg);
+}
+#sk-studio .sk-loop {
+  left:60%;width:33%;height:18%;top:65%;
+  border:1.3cqi solid #fa5a19;border-left:0;border-radius:0 80% 60% 0;
+  box-shadow:0 .5cqi .35cqi #50200945,inset 0 .45cqi .4cqi #551f143d;
+  transform:rotate(-8deg);
+}
+#sk-studio .sk-pc {
+  left:20%;top:11%;width:60%;height:68%;
+  transform:perspective(135cqi) rotateY(-12deg) rotateZ(-3deg);
+  transform-origin:50% 90%; transition:transform .7s cubic-bezier(.23,.81,.23,1);
+}
+#sk-studio .sk-foot {
+  width:84%;height:15%;left:9%;bottom:-2%;border-radius:12% / 25%;
+  background:linear-gradient(90deg,#888079,#ddd4c9 12%,#aaa59b 75%,#726d69 87%,#534d54);
+  box-shadow:0 1.5cqi 1.3cqi #14102450;
+}
+#sk-studio .sk-side {
+  left:13%;right:1%;top:2%;bottom:9%;border-radius:12%;
+  background:linear-gradient(102deg,#f9f3e1 44%,#ccc2b4 69%,#857f79 88%,#605c61);
+  box-shadow:inset -.5cqi .5cqi .8cqi #fff7;
+}
+#sk-studio .sk-side::after {
+  content:"";position:absolute;right:2.7%;top:24%;width:9%;height:45%;
+  background:repeating-linear-gradient(#454045 0 .47cqi,#d5c7b6 .48cqi .68cqi,transparent .7cqi 1.32cqi);
+}
+#sk-studio .sk-case {
+  inset:0 11% 5% 0;border-radius:11% / 10%;
+  background:linear-gradient(125deg,#fffdf2,#e5dfd0 60%,#cbc3b7);
+  box-shadow:inset .6cqi .65cqi .8cqi #fff,inset -.7cqi -.9cqi 1.15cqi #857d75,
+    .3cqi .6cqi .6cqi #16133348,0 2cqi 3cqi #14133525;
+  border:1px solid #7e7b8263;
+}
+#sk-studio .sk-bezel {
+  inset:6% 7% 24%;border-radius:10% / 12%;padding:2.4cqi;
+  background:linear-gradient(150deg,#595657,#a7a192 45%,#fff9ea 86%);
+  box-shadow:0 .25cqi .4cqi white,0 -.25cqi .25cqi #988e82;
+}
+#sk-studio .sk-stage .sk-tube {
+  position:relative;overflow:hidden;border-radius:11% / 14%;width:100%;height:100%;
+  background:linear-gradient(#253067,#d26782 57%,#ffb455 62%,#201636 65%);
+  border:.85cqi solid #22202a;box-shadow:0 0 .8cqi #110f19;
+}
+#sk-studio .sk-tube canvas{display:block;width:100%;height:100%;image-rendering:pixelated}
+#sk-studio .sk-tube::after {
+  content:"";position:absolute;inset:0;border-radius:inherit;
+  box-shadow:inset 0 0 2.8cqi .45cqi #0d092bb3;
+  background:linear-gradient(120deg,#ffffff4d,transparent 38%),
+    repeating-linear-gradient(#120f2900 0 .35cqi,#15063525 .35cqi .59cqi);
+}
+#sk-studio .sk-mark{left:10%;bottom:7%;color:#fa581d}
+#sk-studio .sk-mark svg{width:4.7cqi;height:4.7cqi}
+#sk-studio .sk-slot {
+  bottom:14%;right:10%;width:41%;height:2.8%;background:#292525;
+  border-radius:4cqi;box-shadow:0 .4cqi .22cqi white,0 -.3cqi .25cqi #70665c;
+}
+#sk-studio .sk-led {
+  left:25%;bottom:11.5%;width:3.2%;aspect-ratio:1;border-radius:50%;
+  background:#89e984;box-shadow:0 0 1cqi #9bff6d,inset 0 0 .4cqi #18452e;
+}
+#sk-studio .sk-vents {
+  width:26%;height:5%;bottom:6%;right:10%;
+  background:repeating-linear-gradient(90deg,#635e55 0 .43cqi,#faf5e9 .43cqi .65cqi,transparent .7cqi 1.24cqi);
+}
+#sk-studio .sk-keyboard {
+  width:59%;height:25%;bottom:3%;left:12%;border-radius:3cqi;
+  background:linear-gradient(#d3cabb,#fff9e7);
+  transform:perspective(100cqi) rotateX(53deg) rotateZ(-5deg);
+  box-shadow:0 1.7cqi #b3a999,0 2.4cqi #736e68,0 4cqi 2.6cqi #1013374a;
+}
+#sk-studio .sk-keyboard i {
+  width:92%;height:14.2%;left:4%;top:7%;border-radius:.65cqi;
+  background:repeating-linear-gradient(90deg,#f8f2e6 0 3.25cqi,#cfcbc3 3.3cqi 3.65cqi,#746d67 3.65cqi 4.05cqi);
+  box-shadow:0 .64cqi #918678,0 1cqi #3d3635;
+}
+#sk-studio .sk-keyboard i:nth-child(2){top:25%;background-position:.7cqi 0}
+#sk-studio .sk-keyboard i:nth-child(3){top:43%;background-position:1.6cqi 0}
+#sk-studio .sk-keyboard i:nth-child(4){top:61%;background-position:2.3cqi 0}
+#sk-studio .sk-keyboard i:nth-child(5){top:79%}
+#sk-studio .sk-keyboard i:last-of-type::after {
+  content:"";position:absolute;left:26%;width:46%;height:100%;border-radius:.5cqi;background:#eee6d3;
+}
+#sk-studio .sk-keyboard b {
+  width:15%;right:4%;top:43%;height:14%;border-radius:.6cqi;
+  background:linear-gradient(#ff9b57,#ff551d);box-shadow:0 .75cqi #943517;
+}
+#sk-studio .sk-mouse {
+  width:10%;height:13%;bottom:9%;left:77%;transform:rotate(-12deg) skewX(14deg);
+  background:linear-gradient(120deg,#fffdf4,#e4dac9 60%,#a9a098);
+  border-radius:48% 48% 40% 40%;box-shadow:0 1cqi #978b80,0 1.8cqi 1cqi #16102155;
+}
+#sk-studio .sk-mouse::before {
+  content:"";position:absolute;top:15%;left:47%;height:25%;width:9%;background:#59535d;border-radius:4px;
+}
+@container sk-cta (max-width:650px){
+  #sk-studio .sk-jump{grid-template-columns:100%;gap:20px;width:88.4%;padding:32px 0}
+  #sk-studio h2{font-size:clamp(29px,9.75cqi,52px)}
+  #sk-studio .sk-stage{width:min(92%,365px);margin:auto}
+  #sk-studio p{max-width:32em}
+}
+@media(prefers-reduced-motion:no-preference){
+  #sk-studio .sk-jump:is(:hover,:focus-visible) .sk-pc {
+    transform:perspective(135cqi) rotateY(-4deg) rotateZ(0) translateY(-3%);
+  }
+  #sk-studio .sk-jump:is(:hover,:focus-visible) .sk-ring{transform:rotate(-32deg)}
+  #sk-studio .sk-jump:is(:hover,:focus-visible) .sk-star{transform:rotate(90deg) scale(1.2)}
+  #sk-studio .sk-jump:is(:hover,:focus-visible) .sk-tag svg{transform:rotate(135deg)}
+  #sk-studio .sk-jump:is(:hover,:focus-visible) #sk-studio-button {
+    background:#0d37d9;box-shadow:0 9px 22px #1847ef33;transform:translateY(-2px);
+  }
+  #sk-studio .sk-jump:is(:hover,:focus-visible) #sk-studio-button svg{transform:translate(2px,-2px)}
+  #sk-studio .sk-jump:is(:hover,:focus-visible) .sk-keyboard b{animation:skTap .6s .18s}
+  @keyframes skTap{45%{transform:translateY(.7cqi);box-shadow:0 .1cqi #943517}}
+}

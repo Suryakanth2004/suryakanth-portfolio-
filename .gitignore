@@ -1,0 +1,13 @@
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python cache (for resume.py / sample.py)
+__pycache__/
+*.py[cod]
+
+# Archives
+*.zip
