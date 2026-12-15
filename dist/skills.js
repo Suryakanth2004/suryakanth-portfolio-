@@ -9,7 +9,7 @@ const banks=[
  ['Express.js','ex','Express','I use Express to route requests between the browser and server-side logic.'],
  ['REST API Design & Integration','sim','REST APIs','I connect frontends to server data through REST endpoints, including in my media plugin.','rename'],
  ['WordPress (Custom Plugin Development & Elementor Pro)','W','WordPress','I build custom plugins and develop responsive pages with Elementor Pro.','rename'],
- ['Shopify','bag','Shopify','I manage themes, product catalogs, quality checks and performance across three Volatus stores.'],
+ ['Shopify','bag','Shopify','I maintain theme architecture and update features across three Volatus Shopify stores.'],
  ['Responsive UI Design','screens','UI design','I adapt navigation, typography and layouts to work on phones, tablets and desktops.','pahadi'],
  ['Site Security & Malware Recovery','shield','Security','At Bloom Agency, I restored a compromised WordPress site and strengthened its access controls.'],
  ['PageSpeed & SEO Optimization','speed','Speed & SEO','I improved PageSpeed scores by 20–40 points per site through image compression, lazy loading and caching.']

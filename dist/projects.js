@@ -258,13 +258,12 @@ const roles = [
     "highlights": [
       "I report to the digital strategist and manage day-to-day web engineering for a Canadian drone company.",
       "I’m rebuilding the corporate WordPress site with Elementor Pro and custom code for desktop and mobile.",
-      "I maintain theme architecture and product catalogs across three Shopify stores, handle quality checks and troubleshoot security and performance issues.",
-      "I introduced AI tools to reduce repetitive work for the marketing and content teams."
+      "I maintain the theme architecture and update features across three Shopify stores."
     ],
-    "tools": "WordPress · Elementor Pro · Shopify · AI automation"
+    "tools": "WordPress · Elementor Pro · Shopify · JavaScript"
   },
   {
-    "org": "3MENWORK",
+    "org": "3Webyte",
     "title": "Co-Founder & Web Developer",
     "date": "Jun 2025 – Present",
     "place": "Coimbatore, Tamil Nadu",
@@ -273,7 +272,7 @@ const roles = [
     "focus": "Entrepreneurship",
     "summary": "I co-founded a web studio with two fellow engineering students. I work with clients from the first conversation through launch.",
     "highlights": [
-      "We founded 3MENWORK on June 1, 2025 as an MSME-registered software publishing and web development venture.",
+      "We founded 3Webyte on June 1, 2025 as an MSME-registered software publishing and web development venture.",
       "I find clients, define project scope and deliver responsive WordPress and React websites with technical SEO.",
       "I built the Little Diya Techno Preschool portal as part of a wider freelance portfolio of nine or more web projects."
     ],
@@ -287,14 +286,13 @@ const roles = [
     "exact": "May 4 – Jul 10, 2025",
     "mode": "Remote",
     "focus": "Web development",
-    "summary": "I improved Google PageSpeed scores by 20–40 points per site and restored a compromised WordPress website.",
+    "summary": "I built 10+ WordPress and Shopify websites from scratch as sole developer, managed and redesigned the agency’s site, and recovered it from a critical hack.",
     "highlights": [
-      "I built and deployed WordPress and Shopify sites, testing responsive layouts across browsers.",
-      "Image compression, lazy loading, caching and minification raised PageSpeed scores by 20–40 points per site.",
-      "I restored a compromised WordPress site, removed malware and strengthened access controls, patching and firewall protection.",
-      "I also handled technical SEO, custom plugins and content updates."
+      "Managed the agency’s website—creating new pages daily, redesigning old pages, recovering the site from a critical hack, and optimizing speed and performance across devices.",
+      "Served as the sole developer building 10+ landing pages and complete client websites from scratch using WordPress, Elementor, and Shopify.",
+      "Handled technical SEO, custom plugins, and cross-browser responsive testing before client handover."
     ],
-    "tools": "WordPress · Elementor · PHP · Shopify · PageSpeed",
+    "tools": "WordPress · Elementor · PHP · Shopify · Security",
     "project": "bloom"
   },
   {

@@ -43,12 +43,12 @@ def heading(n):
  line('SURYAKANTH R',812,'M',8.6,muted)
  line(str(n)+' / 2',812,'M',8.6,muted,right=True)
 heading(1)
-y=para('Web developer and electronics engineer with 9+ freelance web projects. I lead web engineering at Volatus Aerospace and co-founded 3MENWORK. My work includes WordPress plugins, Shopify storefronts, React applications and embedded systems.',108,size=10.9,step=14.4)
+y=para('Web developer and electronics engineer with 10+ freelance web projects. I lead web engineering at Volatus Aerospace and co-founded 3Webyte. My work includes WordPress plugins, Shopify storefronts, React applications and embedded systems.',108,size=10.9,step=14.4)
 y=section('Experience',y+15)
 work=[
- 'Lead a WordPress redesign with Elementor Pro and custom code as the sole web engineer. Manage three Shopify stores, from themes and catalogs to performance, security and testing. Introduced AI tools to reduce repetitive content work.',
+ 'Lead a WordPress redesign with Elementor Pro and custom code as the sole web engineer. Maintain theme architecture and update features across three Shopify stores.',
  'Co-founded an MSME software venture with two engineering students. Manage client acquisition, scoping and delivery for responsive WordPress and React sites, including Little Diya Techno Preschool.',
- 'Built WordPress and Shopify sites. Raised Google PageSpeed scores by 20–40 points per site through caching, compression and lazy loading. Restored a compromised site and strengthened access controls.',
+ 'Managed the agency website—building new pages daily, redesigning old pages, optimizing speed across devices, and recovering it from a critical hack. Built 10+ WordPress and Shopify client sites from scratch as sole developer.',
  'Built reusable React components and connected JavaScript interfaces to REST APIs. Worked across UI implementation, testing and deployment for client applications.',
  'Launched custom sites with Elementor and the WordPress block editor. Integrated plugins, configured publishing workflows and handed sites over to clients.',
  'Helped install ESP32 motor controls and MQTT, LoRa and RF telemetry. Tested Wi-Fi starters, AMF genset systems and LED drivers, then trained operators on site.',
