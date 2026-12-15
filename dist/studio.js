@@ -89,13 +89,13 @@ const album=[
  ['tredence-2','Tredence Infinity AI Hackathon, 2025'],
  ['bannari1','Bannari Amman project presentation, 2025'],
  ['bestoutgoing-student','Best Outgoing Student, 2023'],
- ['istestudent','ISTE Best Student Award, 2023']
+ ['istestudent','ISTE Best Student Award, 2023','50% 4%']
 ];
 const photos=$('.snapshots'),dots=$('.photo-dots');
 let front=0,drag=null;
-album.forEach(([src,caption],i)=>{
+album.forEach(([src,caption,pos],i)=>{
  const snap=document.createElement('figure');
- snap.innerHTML=`<img src="images/${src}.webp" alt="${caption}" loading="lazy" draggable="false"><figcaption>${caption}</figcaption>`;
+ snap.innerHTML=`<img src="images/${src}.webp" alt="${caption}" loading="lazy" draggable="false"${pos?` style="object-position:${pos}"`:''}><figcaption>${caption}</figcaption>`;
  photos.append(snap);
  const dot=document.createElement('button');
  dot.setAttribute('aria-label',caption);dot.onclick=()=>flipPhoto(i);dots.append(dot);
