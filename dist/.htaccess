@@ -1,0 +1,21 @@
+AddType text/markdown .md
+AddType application/json .json
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Serve Markdown representation on suryakanth.in when an agent sends Accept: text/markdown
+  RewriteCond %{HTTP_HOST} ^(www\.)?suryakanth\.in$ [NC]
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteCond %{REQUEST_URI} ^/(index\.html)?$ [NC]
+  RewriteRule ^ index.md [L,T=text/markdown;charset=utf-8]
+</IfModule>
+
+<FilesMatch "^(index\.html|index\.md)$">
+  <IfModule mod_headers.c>
+    Header append Vary "Accept"
+    Header set Link '</llms.txt>; rel="alternate"; type="text/plain"'
+    Header add Link '</index.md>; rel="alternate"; type="text/markdown"'
+    Header add Link '</.well-known/mcp/server-card.json>; rel="describedby"; type="application/json"'
+  </IfModule>
+</FilesMatch>

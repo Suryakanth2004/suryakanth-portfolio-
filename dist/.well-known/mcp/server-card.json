@@ -1,0 +1,47 @@
+{
+  "name": "suryakanth-portfolio",
+  "version": "1.0.0",
+  "endpoint": "https://suryakanth.in/.well-known/mcp/server-card.json",
+  "serverInfo": {
+    "name": "suryakanth-portfolio",
+    "title": "Suryakanth R Portfolio",
+    "version": "1.0.0"
+  },
+  "description": "Public portfolio, engineering projects, experience, and contact information for Suryakanth R.",
+  "websiteUrl": "https://suryakanth.in/",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://suryakanth.in/"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "get_contact_info",
+      "description": "Retrieve Suryakanth R's public contact details, CV link, and social profiles."
+    },
+    {
+      "name": "get_portfolio_info",
+      "description": "Retrieve Suryakanth R's featured engineering projects, experience, and core skills."
+    }
+  ],
+  "resources": [
+    {
+      "uri": "https://suryakanth.in/llms.txt",
+      "name": "llms.txt",
+      "mimeType": "text/plain"
+    },
+    {
+      "uri": "https://suryakanth.in/index.md",
+      "name": "Homepage Markdown",
+      "mimeType": "text/markdown"
+    }
+  ]
+}

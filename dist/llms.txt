@@ -1,0 +1,21 @@
+# Suryakanth R
+
+> Personal engineering and web development portfolio of Suryakanth R, a software and web developer and electronics engineer based in Coimbatore, Tamil Nadu, India.
+
+## Key Pages
+- [Homepage](https://suryakanth.in/): Full portfolio featuring web development, AI systems, embedded electronics projects, skills, experience, and awards.
+- [Homepage (Markdown)](https://suryakanth.in/index.md): Token-efficient Markdown summary of this portfolio.
+- [Freelance Studio](https://studio.suryakanth.in/): Dedicated client services site for WordPress, Shopify, custom software, and AI workflows.
+- [Curriculum Vitae (PDF)](https://suryakanth.in/Suryakanth-R.pdf): Two-page downloadable résumé.
+- [Terms & Privacy](https://suryakanth.in/terms.html): Terms of use and contact privacy notice.
+
+## Highlights
+- **Current Roles:** Website Developer / Frontend Developer Intern at Volatus Aerospace Inc. (WordPress rebuild & Shopify theme architecture) and Co-Founder & Web Developer at 3Webyte.
+- **Featured Work:** AI Media Renamer (WordPress + Gemini 2.5 Flash plugin), Sign Language Glove (embedded C++ & React Bluetooth interface), MindMate AI (Tredence Infinity AI Hackathon Milestone 1 winner), EchoLoved (RAG memory system), and 10+ client websites.
+- **Core Stack:** WordPress, Elementor Pro, Shopify, Liquid, JavaScript, React.js, Node.js, Python, LLMs/RAG, Embedded C/C++, ESP32, MQTT, LoRa.
+
+## Profiles & Contact
+- Email: suryakanth1011@gmail.com
+- Phone: +91 90808 08376
+- GitHub: https://github.com/Suryakanth2004
+- LinkedIn: https://www.linkedin.com/in/suryakanth-r-71b8541b9/
